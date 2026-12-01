@@ -1,0 +1,8 @@
+[
+  {"id": "u-w1-map", "week_number": 1, "kind": "lesson", "title": "Relationship map: how we work together today", "description": "Each co-founder maps roles, decision rights and unspoken expectations, then compares."},
+  {"id": "u-w2-needs", "week_number": 2, "kind": "exercise", "title": "Naming needs without blame", "description": "Practice turning complaints into concrete requests using the observation-feeling-need-request pattern."},
+  {"id": "u-w3-decisions", "week_number": 3, "kind": "lesson", "title": "Decision rights matrix", "description": "Agree who decides, who is consulted and who is informed for hiring, fundraising, product and spend."},
+  {"id": "u-w4-conflict", "week_number": 4, "kind": "exercise", "title": "The repair conversation", "description": "A structured 30-minute conversation to repair after a conflict: acknowledge, own your part, agree one change."},
+  {"id": "u-w5-energy", "week_number": 5, "kind": "reflection", "title": "Energy audit", "description": "Track for one week which tasks give and drain energy; discuss redistribution with your co-founder."},
+  {"id": "u-w6-equity", "week_number": 6, "kind": "lesson", "title": "Talking about equity and vesting", "description": "How to raise equity fairness, vesting and leaver scenarios without it turning into a fight."}
+]
